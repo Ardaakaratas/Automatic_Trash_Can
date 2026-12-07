@@ -1,4 +1,4 @@
-# Arduino Automatic Trash Can
+# Automatic Trash Can
 
 A contactless automatic trash can prototype built using an Arduino Uno, an HC-SR04 ultrasonic distance sensor, and an SG90 micro servo motor.
 
